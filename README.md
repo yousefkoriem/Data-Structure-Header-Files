@@ -2,7 +2,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/C++-Header_Library-00599c?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL_3.0-22c55e?style=for-the-badge" alt="GPL-3.0 License" /></a>
+  <a href="https://github.com/yousefkoriem/Data-Structure-Header-Files/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-GPL_3.0-22c55e?style=for-the-badge" alt="GPL-3.0 License" /></a>
 </p>
 
 Reusable **C++** header-file implementations of core linked list data structures, iterators, and utility algorithms.
@@ -23,4 +23,4 @@ Reusable **C++** header-file implementations of core linked list data structures
 
 ## License
 
-This project is licensed under the [GPL-3.0 License](LICENSE).
+This project is licensed under the [GPL-3.0 License](https://github.com/yousefkoriem/Data-Structure-Header-Files/blob/main/LICENSE).
